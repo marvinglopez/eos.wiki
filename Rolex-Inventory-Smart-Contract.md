@@ -1,1 +1,1 @@
-**This tutorial assumes that you have completed tutorials [Getting Started With Contracts](Tutorial-Getting-Started-With-Contracts) and [Eosio.token, Exchange, and Eosio.msig Contracts](Tutorial-eosio-token-Contract).**
+**This tutorial assumes that you have completed tutorials [Getting Started With Contracts](https://github.com/EOSIO/eos/wiki/Tutorial-Getting-Started-With-Contracts) and [Eosio.token, Exchange, and Eosio.msig Contracts](https://github.com/EOSIO/eos/wiki/Tutorial-eosio-token-Contract).**
